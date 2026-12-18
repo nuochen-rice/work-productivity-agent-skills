@@ -17,14 +17,14 @@ Reusable AI agent skills for everyday work productivity.
 
 This repository provides reusable AI agent skills for operations, user research, knowledge organization, and visual communication.
 
-Four skills are currently available:
+Four skills are currently available. All of them are bilingual — every SKILL.md section leads with English and follows with a `> 中文：` block, and each description carries both English and Chinese trigger words.
 
 | Skill | Description | Best for |
 | --- | --- | --- |
 | [`campaign-retrospective-en`](#campaign-survey-retrospective) | Generates a structured campaign or survey retrospective and cleans raw survey feedback. | Campaign reviews, survey analysis, promotion reviews, and user-feedback synthesis |
 | [`lark-whiteboard-gen`](#lark-whiteboard-generator) | Turns natural-language prompts or documents into editable Lark whiteboards. | Architecture diagrams, process maps, roadmaps, operating models, and knowledge maps |
 | [`report-web-glass`](#report-web-glass) | Turns raw materials into a glassmorphism narrative single-page HTML report (dark / light themes) and deploys it. | Background briefings, project kickoffs, research reports, and stakeholder alignment |
-| [`product-promo-illustration`](#product-promo-illustration) | Produces a cohesive set of bitmap promo illustrations: comic-style in-article graphics, pain-point / capability-benefit visuals, wiki headers, and card images. | Promo comics, in-document figures, header images, card posters, before/after comparisons |
+| [`product-promo-illustration`](#product-promo-illustration) | Produces a cohesive set of promo illustrations for internal tools and platforms: in-document figures, group-card posters, wiki headers, and banners, built on a pain-point / capability-benefit narrative. | Promo comics, in-document figures, header images, card posters, before/after comparisons |
 
 ## Installation
 
@@ -52,6 +52,8 @@ npx skills add nuochen-rice/work-productivity-agent-skills \
 ```
 
 ### 🎞️Product Promo Illustration
+
+The package is bilingual: `references/en/` and `references/zh/` ship together, and the prompt language decides which set is read.
 
 ```bash
 npx skills add nuochen-rice/work-productivity-agent-skills \
@@ -132,7 +134,7 @@ Not for: full web apps requiring login / backend / multiple routes, or charts me
 
 ## 🎞️Product Promo Illustration
 
-`product-promo-illustration` distills product copy (pain point → platform action → benefit) into a cohesive set of bitmap illustrations ready to drop into documents, group cards, or pages.
+`product-promo-illustration` turns product copy for internal tools and platforms (pain point → platform action → benefit) into a cohesive set of promo illustrations ready to drop into in-document figures, group-card posters, wiki headers, and banners.
 
 Key defaults and options:
 
@@ -158,14 +160,14 @@ Use this skill when you need to:
 
 这个仓库提供面向日常工作提效的 AI Agent Skills，适用于运营复盘、用户调研、知识整理和可视化表达等场景。
 
-目前提供四个 Skill：
+目前提供四个 Skill，均为双语——每份 SKILL.md 每节先英文、再用 `> 中文：` 附中文；description 同时带中英触发词。
 
 | Skill | 能力说明 | 适用场景 |
 | --- | --- | --- |
 | [`campaign-retrospective-en`](#宣发与调研复盘) | 生成结构化活动或调研复盘，并清洗原始问卷反馈。 | 活动复盘、调研分析、宣发复盘、用户反馈分析 |
 | [`lark-whiteboard-gen`](#飞书画板生成器) | 将自然语言或文档转换成可编辑的飞书画板。 | 产品架构、流程图、路线图、运营模型、知识地图 |
 | [`report-web-glass`](#报告式玻璃拟态长页) | 将现有材料整理成玻璃拟态叙事长页 HTML 报告（深色 / 浅色主题），并部署成可访问链接。 | 背景说明、项目 kickoff、调研报告、方案对齐 |
-| [`product-promo-illustration`](#产品宣传漫画配图) | 生成成套位图宣传插画：文章漫画配图、痛点 / 能力收益图、wiki 头图与卡片图。 | 宣传漫画、文档配图、头图、卡片海报、前后对比 |
+| [`product-promo-illustration`](#产品宣传插画) | 为内部工具与平台生成成套产品宣传插画：文档正文配图、群卡片海报、wiki 头图与 banner。 | 产品宣传、文档配图、头图、卡片海报、前后对比 |
 
 ## 安装方式
 
@@ -192,7 +194,9 @@ npx skills add nuochen-rice/work-productivity-agent-skills \
   --skill report-web-glass
 ```
 
-### 🎞️安装产品宣传漫画配图 Skill
+### 🎞️安装产品宣传插画 Skill
+
+安装包已合并为双语版：`references/en/` 与 `references/zh/` 同时随包分发，按提问语言取用。
 
 ```bash
 npx skills add nuochen-rice/work-productivity-agent-skills \
@@ -269,11 +273,11 @@ npx skills add nuochen-rice/work-productivity-agent-skills \
 
 不适用于：需要登录 / 后端 / 多路由的完整 Web 应用，或要嵌进飞书文档的图表。
 
-<a id="产品宣传漫画配图"></a>
+<a id="产品宣传插画"></a>
 
-## 🎞️产品宣传漫画配图
+## 🎞️产品宣传插画
 
-`product-promo-illustration` 把产品文案（痛点 → 平台动作 → 收益）提炼成成套位图插画，可直接放入文档、群卡片或页面。
+`product-promo-illustration` 把内部工具与平台的产品文案（痛点 → 平台动作 → 收益）提炼成成套宣传插画，可直接放入文档正文、群卡片海报、wiki 头图或 banner。
 
 默认参数与可选项：
 
@@ -284,7 +288,7 @@ npx skills add nuochen-rice/work-productivity-agent-skills \
 
 适合以下场景：
 
-- 绘制宣传漫画或文档配图；
+- 绘制产品宣传插画或文档配图；
 - 制作头图或卡片海报；
 - 生成前后对比图；
 - 按同一风格延展成套图，或对已有插画的底色、文字、布局做迭代。
